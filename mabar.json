@@ -1,6 +1,13 @@
 {
   "servers": [
-    { "name": "Server 1", "url": "wss://mabar.malalagame.com/mabar" }
+    {
+      "name": "Server 1",
+      "url": "wss://mabar.malalagame.com/mabar"
+    },
+    {
+      "name": "Server 2",
+      "url": "wss://mabar2.malalagame.com/mabar"
+    }
   ],
   "batas": 5000,
   "ban": [],
