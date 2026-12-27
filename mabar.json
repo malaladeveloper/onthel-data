@@ -31,6 +31,10 @@
     {
       "name": "Server 8",
       "url": "wss://mabar8.malalagame.com/mabar"
+    },
+    {
+      "name": "Server 9",
+      "url": "wss://mabar9.malalagame.com/mabar"
     }
   ],
   "batas": 5000,
