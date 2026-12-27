@@ -7,6 +7,10 @@
     {
       "name": "Server 2",
       "url": "wss://mabar2.malalagame.com/mabar"
+    },
+    {
+      "name": "Server 3",
+      "url": "wss://mabar3.malalagame.com/mabar"
     }
   ],
   "batas": 5000,
